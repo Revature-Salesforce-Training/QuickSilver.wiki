@@ -17,9 +17,9 @@ Going to do:
 Blockers:
 
 Matt McCain
-What we did: 
-Going to do:
-Blockers:
+What we did: SDLC - Made Flash Cards
+Going to do: Study the new material & study group with Samir and anyone else who wants to join.
+Blockers: None yet
 
 Zablon Charles
 What we did: 
