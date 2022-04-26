@@ -28,4 +28,4 @@ Blockers:
 John Haberkorn
 What we did: Orientation, set up my accounts
 Going to do: review week 1 material and prepare for QC's
-Blockers: My Wffi is currently out of order
+Blockers: My Wifi is currently out of order
