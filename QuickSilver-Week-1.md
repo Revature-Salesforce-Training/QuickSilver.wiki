@@ -21,9 +21,9 @@
 * Blockers: None yet
 
 ### Zablon Charles
-* What we did: 
-* Going to do:
-* Blockers:
+* What we did: Went through orientation and terminology
+* Going to do: Set up our team
+* Blockers: none
 
 ### John Haberkorn
 * What we did: Orientation, set up my accounts
