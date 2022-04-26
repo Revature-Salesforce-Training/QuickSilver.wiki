@@ -1,4 +1,3 @@
-Welcome to the QuickSilver wiki!
 04/26/2022
 
 Kathryn Olsen
