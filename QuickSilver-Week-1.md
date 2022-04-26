@@ -1,6 +1,6 @@
 ## 04/26/2022
 
-### Kathryn Olsen
+### Kathryn Olsen - Team Lead Week 1
 * What we did: Orientations 
 * Going to do: Work together to build our team. Study the modules.
 * Blockers:  None.
