@@ -15,10 +15,10 @@ What we did: Learnt SDLC concepts like the big bang, waterfall and agile methodo
 Going to do: Look over week 1 in more detail to prepare for the coming days
 Blockers: None
 
-Matt McCain
-What we did: SDLC - Made Flash Cards
-Going to do: Study the new material & study group with Samir and anyone else who wants to join.
-Blockers: None yet
+### Matt McCain
+* What we did: SDLC - Made Flash Cards
+* Going to do: Study the new material & study group with Samir and anyone else who wants to join.
+* Blockers: None yet
 
 Zablon Charles
 What we did: 
