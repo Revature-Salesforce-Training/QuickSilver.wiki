@@ -6,7 +6,7 @@ What we did: Orientations
 Going to do: Work together to build our team. Study the modules.
 Blockers:  None.
 
-### Alex Griggs
+Alex Griggs
 * What we did: Filled out paperwork
 * Going to do: Study the modules
 * Blockers: None
