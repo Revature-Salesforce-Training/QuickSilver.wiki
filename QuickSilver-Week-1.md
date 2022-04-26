@@ -6,9 +6,9 @@
 * Blockers:  None.
 
 ### Alex Griggs
-* What we did: 
-* Going to do:
-* Blockers:
+* What we did: Fill out paperwork
+* Going to do: Study the modules
+* Blockers: None
 
 ### Nate Kappler
 * What we did: Learnt SDLC concepts like the big bang, waterfall and agile methodology and went through orientation
