@@ -2,9 +2,9 @@ Welcome to the QuickSilver wiki!
 04/26/2022
 
 Kathryn Olsen
-What we did: 
-Going to do:
-Blockers:
+What we did: Orientations 
+Going to do: Work together to build our team. Study the modules.
+Blockers:  None.
 
 Alex Griggs
 What we did: 
