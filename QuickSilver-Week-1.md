@@ -58,6 +58,6 @@
 * Blockers:
 
 ### John Haberkorn
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Fixed my wifi, reviewed the html notes, re-watched the class video about gitbash
+* Going to do: order a new camera or another moniter. work on trailhead. make a personal html project
+* Blockers: my computer setup is not optimal - I am split between two devices and that makes it harder to focus on zoom lectures
