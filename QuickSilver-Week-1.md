@@ -29,3 +29,35 @@
 * What we did: Orientation, set up my accounts
 * Going to do: review week 1 material and prepare for QC's
 * Blockers: My Wifi is currently out of order
+
+## 04/27/2022
+
+### Kathryn Olsen - Team Lead Week 1
+* What we did: 
+* Going to do: 
+* Blockers:  
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers:
+
+### Nate Kappler
+* What we did: 
+* Going to do: 
+* Blockers:
+
+### Matt McCain
+* What we did: 
+* Going to do: 
+* Blockers:
+
+### Zablon Charles
+* What we did: 
+* Going to do: 
+* Blockers:
+
+### John Haberkorn
+* What we did: 
+* Going to do: 
+* Blockers:
