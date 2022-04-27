@@ -33,9 +33,9 @@
 ## 04/27/2022
 
 ### Kathryn Olsen - Team Lead Week 1
-* What we did: 
-* Going to do: 
-* Blockers:  
+* What we did: Introduction to HTML and Github.
+* Going to do: Continuing to study modules.
+* Blockers: New learning curve. 
 
 ### Alex Griggs
 * What we did: 
