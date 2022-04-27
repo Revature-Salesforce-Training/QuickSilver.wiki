@@ -48,9 +48,9 @@
 * Blockers: Salesforce trailmix module had trouble creating the playground 
 
 ### Matt McCain
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Git, Github, Badge, HTML
+* Going to do: Badge
+* Blockers: time
 
 ### Zablon Charles
 * What we did: 
