@@ -38,9 +38,9 @@
 * Blockers: New learning curve. 
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Introduction to HTML Github
+* Going to do: Flashcards, more modules
+* Blockers: None
 
 ### Nate Kappler
 * What we did: 
