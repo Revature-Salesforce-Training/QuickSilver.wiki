@@ -53,9 +53,9 @@
 * Blockers: time
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Htlm , Git intro
+* Going to do: Trailhead Badges
+* Blockers: none
 
 ### John Haberkorn
 * What we did: Fixed my wifi, reviewed the html notes, re-watched the class video about gitbash
