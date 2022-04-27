@@ -43,9 +43,9 @@
 * Blockers: None
 
 ### Nate Kappler
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Learnt HTML and git/github
+* Going to do: Finish up github trailmix
+* Blockers: Salesforce trailmix module had trouble creating the playground 
 
 ### Matt McCain
 * What we did: 
