@@ -55,9 +55,9 @@
 ## 04/28/2022
 
 ### Kathryn Olsen - Team Lead Week 1
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Worked on Trailmixes, continued HTML and CSS modules and training, introduced to APIs.
+* Going to do: Java Script introduction, Wireframe, Project P0, external API.
+* Blockers: New learning curves.
 
 ### Alex Griggs
 * What we did: 
