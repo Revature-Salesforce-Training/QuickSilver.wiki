@@ -60,7 +60,7 @@
 * Blockers: New learning curves.
 
 ### Alex Griggs
-* What we did: Trailhead for salesforce, P0 research
+* What we did: Trailhead for salesforce, P0 research/testing
 * Going to do: P0
 * Blockers: An unknown number of issues with basic JS (APIs and/or importing libraries)
 
