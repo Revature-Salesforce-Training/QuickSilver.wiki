@@ -75,6 +75,6 @@
 * Blockers: none
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Intro to css, Api fetch, and did some trailheads
+* Going to do: trailheads, wireframe
+* Blockers: none
