@@ -61,3 +61,35 @@
 * What we did: Fixed my wifi, reviewed the html notes, re-watched the class video about gitbash
 * Going to do: order a new camera or another moniter. work on trailhead. make a personal html project
 * Blockers: my computer setup is not optimal - I am split between two devices and that makes it harder to focus on zoom lectures
+
+## 04/28/2022
+
+### Kathryn Olsen - Team Lead Week 1
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Nate Kappler
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Matt McCain
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### John Haberkorn
+* What we did: 
+* Going to do: 
+* Blockers: 
