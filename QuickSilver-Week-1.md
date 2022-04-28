@@ -75,9 +75,9 @@
 * Blockers: 
 
 ### Nate Kappler
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Got github badge, learnt more about css and html 
+* Going to do: Learn about javascript and implementing external APIs
+* Blockers: Still have salesforce badge issues
 
 ### Matt McCain
 * What we did: 
