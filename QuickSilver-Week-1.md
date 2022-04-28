@@ -70,9 +70,9 @@
 * Blockers: Still have salesforce badge issues
 
 ### Matt McCain
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Git/Github badge, html/css module
+* Going to do: p0 Wireframe
+* Blockers: none
 
 ### Zablon Charles
 * What we did: 
