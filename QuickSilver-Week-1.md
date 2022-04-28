@@ -60,9 +60,9 @@
 * Blockers: New learning curves.
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Trailhead for salesforce, P0 research
+* Going to do: P0
+* Blockers: An unknown number of issues with basic JS (APIs and/or importing libraries)
 
 ### Nate Kappler
 * What we did: Got github badge, learnt more about css and html 
