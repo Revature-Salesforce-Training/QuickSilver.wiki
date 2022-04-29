@@ -77,9 +77,9 @@
 * Blockers: None so far
 
 ### Nate Kappler
-* What we did:
-* Going to do: 
-* Blockers: 
+* What we did: Learnt CSS and javascript
+* Going to do: Start up P0 wireframe and implementation
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
