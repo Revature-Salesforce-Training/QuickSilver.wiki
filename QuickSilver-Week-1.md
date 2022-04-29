@@ -67,9 +67,9 @@
 ## 04/29/2022
 
 ### Kathryn Olsen - Team Lead Week 1
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Javascript
+* Going to do: P0, Trailmixes.
+* Blockers: None
 
 ### Alex Griggs
 * What we did: Imported one javascript library
