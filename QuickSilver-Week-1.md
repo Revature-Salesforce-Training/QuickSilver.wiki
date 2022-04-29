@@ -72,7 +72,7 @@
 * Blockers: 
 
 ### Alex Griggs
-* What we did: Imported one javascript
+* What we did: Imported one javascript library
 * Going to do: P0
 * Blockers: None so far
 
