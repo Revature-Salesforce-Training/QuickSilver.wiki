@@ -15,11 +15,6 @@
 * Going to do: Look over week 1 in more detail to prepare for the coming days
 * Blockers: None
 
-### Matt McCain
-* What we did: SDLC - Made Flash Cards
-* Going to do: Study the new material & study group with Samir and anyone else who wants to join.
-* Blockers: None yet
-
 ### Zablon Charles
 * What we did: Went through orientation and terminology
 * Going to do: Set up our team
@@ -41,11 +36,6 @@
 * What we did: Learnt HTML and git/github
 * Going to do: Finish up github trailmix
 * Blockers: Salesforce trailmix module had trouble creating the playground 
-
-### Matt McCain
-* What we did: Git, Github, Badge, HTML
-* Going to do: Badge
-* Blockers: time
 
 ### Zablon Charles
 * What we did: Htlm , Git intro
@@ -69,12 +59,29 @@
 * Going to do: Learn about javascript and implementing external APIs
 * Blockers: Still have salesforce badge issues
 
-### Matt McCain
-* What we did: Git/Github badge, html/css module
-* Going to do: p0 Wireframe
-* Blockers: none
-
 ### Zablon Charles
 * What we did: Intro to css, Api fetch, and did some trailheads
 * Going to do: trailheads, wireframe
 * Blockers: none
+
+## 04/29/2022
+
+### Kathryn Olsen - Team Lead Week 1
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do:
+* Blockers: 
+
+### Nate Kappler
+* What we did:
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles
+* What we did: 
+* Going to do: 
+* Blockers:
