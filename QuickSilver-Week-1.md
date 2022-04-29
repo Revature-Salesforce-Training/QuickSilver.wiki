@@ -72,9 +72,9 @@
 * Blockers: 
 
 ### Alex Griggs
-* What we did: 
-* Going to do:
-* Blockers: 
+* What we did: Imported one javascript
+* Going to do: P0
+* Blockers: None so far
 
 ### Nate Kappler
 * What we did:
