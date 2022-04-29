@@ -82,6 +82,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Javascript, html,
+* Going to do: continue wireframing, p(0) project
+* Blockers: none
