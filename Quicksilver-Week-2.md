@@ -16,6 +16,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did:  Trailheads, Finished P(0)
+* Going to do: Prepare for project presentation
+* Blockers: none
