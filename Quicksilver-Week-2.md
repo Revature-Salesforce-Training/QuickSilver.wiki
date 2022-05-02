@@ -1,9 +1,9 @@
 ## 05/02/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers:  
+* What we did: Went through Week 1 Curriculum, prepared for P0, worked on P0.
+* Going to do: Complete P0.
+* Blockers:  Learning Curves.
 
 ### Alex Griggs - Team Lead Week 2
 * What we did: 
