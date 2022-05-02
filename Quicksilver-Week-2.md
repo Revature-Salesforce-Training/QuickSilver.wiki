@@ -6,9 +6,9 @@
 * Blockers:  Learning Curves.
 
 ### Alex Griggs - Team Lead Week 2
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: P0
+* Going to do: Finish P0 and prepare presentation
+* Blockers: None
 
 ### Nate Kappler
 * What we did: 
