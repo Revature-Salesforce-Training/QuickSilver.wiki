@@ -11,9 +11,9 @@
 * Blockers: None
 
 ### Nate Kappler
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished P0 and went over week 1 modules
+* Going to do: Prepare to present P0 on Tuesday
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
