@@ -43,3 +43,41 @@ async function getInfo() {
    //clearing the Div to an empty string.
    myDiv.innerHTML = "";
 ```
+
+# Nate's Thoughts:
+I had a lot of fun with P0, there were some frustrating moments during the development, but I persevered through them and at the end of the day I'm a better coder for it. I had issues with indexing into the JSON array initially but I eventually figured out how to do it. I also had some problems 
+formatting the text on the page in a manner that I was pleased with in CSS, but I eventually figured that out as well. At then end of the day, I'm happy that I could get the page to look the way I wanted and that I was able to implement the API effectively.
+
+Something I did well: Style the page using CSS
+
+Something I could improve upon: Working on my HTML formatting
+
+Something I am proud of: Id say I'm most proud my my JavaScript code and how clean it looks, here is a small portion of it
+
+```
+//Get the films with the character in them
+            if(result.results[0].films != ''){ //If the character stars in any of the movies
+                info = document.createElement('li');
+                info.innerHTML = "Films:";
+                info.setAttribute("style", "list-style-type: none;"); //Takes away the bullet point for a nicer look
+                filmData.appendChild(info);
+
+                for(let i=0;i < result.results[0].films.length; i++){ //Iterate through the list of films and add them to the filmInfo list
+                    res1 = fetch(result.results[0].films[i])
+                    .then((value1) => {
+                        return value1.json();
+                    })
+                    .then((result1) => { 
+                            info = document.createElement('li');
+                            info.innerHTML = result1.title;
+                            filmData.appendChild(info);
+                    });
+                }
+            }
+            else{ //If the character does NOT star in any of the movies
+                info = document.createElement('li');
+                info.innerHTML = "This character does not appear in any films"
+                filmData.appendChild(info);
+            }
+```
+
