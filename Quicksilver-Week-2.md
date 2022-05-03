@@ -38,6 +38,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did:  
-* Going to do: 
-* Blockers: 
+* What we did: Finished project Zero
+* Going to do: Study notes & do more modules
+* Blockers: Quizzes
