@@ -8,7 +8,7 @@ The API search terms here may look ugly to you, but getting this to work was act
 ```// Given an arbitrary string, tries to produce the title of a wikipedia article (like a search bar)
 async function getTitle(entry)
 {
-	let fetchRes = await fetch(https://en.wikipedia.org/w/api.php?action=query&list=search&prop=info&inprop=url&utf8=&format=json&origin=*&srlimit=1&srsearch=${entry}`);
+	let fetchRes = await fetch(https://en.wikipedia.org/w/api.php?action=query&list=search&prop=info&inprop=url&utf8=&format=json&origin=*&srlimit=1&srsearch=${entry});
 	let parsedFetchRes = await fetchRes.json();
 	console.log(parsedFetchRes.query.search[0].title);
 	return parsedFetchRes.query.search[0].title;
