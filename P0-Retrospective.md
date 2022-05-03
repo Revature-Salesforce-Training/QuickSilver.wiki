@@ -80,4 +80,23 @@ Something I am proud of: Id say I'm most proud my my JavaScript code and how cle
                 filmData.appendChild(info);
             }
 ```
+# Charles' Thoughts
+Something i did well: I managed to build a pretty modern design for my project and i am proud about that.
 
+Something i am proud of: I am proud of how i was able to communicate with my team and collaborate. I was also able to get some ideas about my project from my team and overall it was a great team experience. I had thought the project would be hard to complete but i was able to get it done in time for presentation.
+
+The piece of code i am most proud of is my API fetch: 
+```
+{
+const API = "https://api.tvmaze.com/seasons/1/episodes";
+ fetch(API)
+      .then((res) => res.json())
+      .then((json) => {
+        this.setState({
+          items: json,
+          DataisLoaded: true,
+        });
+      });
+}
+```
+With this code, i was able to get any point of data i wanted by simply changing a few parameters in the API link. I was also able to use catch method to detect any errors from the endpoint and display a message in its place that our user can interpret. 
