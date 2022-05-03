@@ -23,9 +23,9 @@
 ## 05/03/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers:  
+* What we did: Finished Project P0.
+* Going to do: Present P0, work on Trailmixes.
+* Blockers:  None
 
 ### Alex Griggs - Team Lead Week 2
 * What we did: 
