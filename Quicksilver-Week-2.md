@@ -28,9 +28,9 @@
 * Blockers:  None
 
 ### Alex Griggs - Team Lead Week 2
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished P0
+* Going to do: Probably some trailhead after the presentation
+* Blockers: Bad at frontend stuff
 
 ### Nate Kappler
 * What we did: 
