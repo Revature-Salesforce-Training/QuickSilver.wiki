@@ -12,7 +12,7 @@ async function getTitle(entry)
 	let parsedFetchRes = await fetchRes.json();
 	console.log(parsedFetchRes.query.search[0].title);
 	return parsedFetchRes.query.search[0].title;
-}```
+}
 
 
 #Kathryn's Thoughts:
