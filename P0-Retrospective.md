@@ -30,6 +30,7 @@ calm, I should be able to eventually complete my task.
 I am most proud of this piece of my JavaScript code.  I am most proud of this because I think that this is where
 I learned the most.  
 
+```
 async function getInfo() {
     //text input a value into the query selector
    let pokemon = document.querySelector('#textInput').value;
@@ -41,4 +42,4 @@ async function getInfo() {
    let myDiv = document.querySelector('#myDiv');
    //clearing the Div to an empty string.
    myDiv.innerHTML = "";
-
+```
