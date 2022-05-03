@@ -17,11 +17,18 @@ async function getTitle(entry)
 
 #Kathryn's Thoughts:
 
-Something I did well:  I believe that I was able to communicate my issues well.  I had some learning curves because of some new material, but I feel much more comfortable because I was able to reach out and ask questions.
+Something I did well:  I believe that I was able to communicate my issues well.  I had some learning curves because 
+of some new material, but I feel much more comfortable because I was able to reach out and ask questions.
 
-Something I could do better:  Asking the right question is the key to debugging and finding out what you need to fix any code.  Asking questions is okay, since I am learning new material, but I learned that after I get some more experience, asking myself the right question and doing research is going to be the key for any job or task I want to complete.  I felt a little lost with bits, and I want to work on feeling less flustered, and simply just try to ask the right question, and answer that question.  If I keep plugging away at questions and remain calm, I should be able to eventually complete my task.
+Something I could do better:  Asking the right question is the key to debugging and finding out what you need to 
+fix any code.  Asking questions is okay, since I am learning new material, but I learned that after I get some 
+more experience, asking myself the right question and doing research is going to be the key for any job or task 
+I want to complete.  I felt a little lost with bits, and I want to work on feeling less flustered, and simply 
+just try to ask the right question, and answer that question.  If I keep plugging away at questions and remain 
+calm, I should be able to eventually complete my task.
 
-I am most proud of this piece of my JavaScript code.  I am most proud of this because I think that this is where I learned the most.  
+I am most proud of this piece of my JavaScript code.  I am most proud of this because I think that this is where
+I learned the most.  
 
 async function getInfo() {
     //text input a value into the query selector
