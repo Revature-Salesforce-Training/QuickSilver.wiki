@@ -87,8 +87,8 @@ Something i am proud of: I am proud of how i was able to communicate with my tea
 
 The piece of code i am most proud of is my API fetch: 
 ```
-{
 const API = "https://api.tvmaze.com/seasons/1/episodes";
+{
  fetch(API)
       .then((res) => res.json())
       .then((json) => {
