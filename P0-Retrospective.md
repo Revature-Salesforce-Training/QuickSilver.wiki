@@ -1,5 +1,5 @@
 # Alex's thoughts
-It was fortunate that someone made a library for the very difficult task of parsing html that was cowritten by millions of unorganized people.
+The part that I did best was the presentation, if that counts. I didn't have time to implement the Markov chain, so the webpage itself isn't all that impressive. I'm glad that I could make my idea work in spite of the problems.
 
 There were numerous problems. I couldn't import any libraries, despite my best efforts, and had to compile the whole dependency tree into one file with my code to use a library. JS really is as bad as I've heard; I don't like fighting it on every line when I've already got perfectly good languages. Also, CSS is still pretty tricky for me. Not to mention that I think HTML is super boring, which is why I wasn't willing to give up on my idea and make something boring with it.
 
