@@ -100,3 +100,5 @@ const API = "https://api.tvmaze.com/seasons/1/episodes";
 }
 ```
 With this code, i was able to get any point of data i wanted by simply changing a few parameters in the API link. I was also able to use catch method to detect any errors from the endpoint and display a message in its place that our user can interpret. 
+
+# Group Retrospective
