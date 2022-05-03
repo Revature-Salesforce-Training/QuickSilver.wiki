@@ -33,9 +33,9 @@
 * Blockers: Bad at frontend stuff
 
 ### Nate Kappler
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished P0 Presentation and practiced speech
+* Going to do: Study the material more
+* Blockers: None
 
 ### Zablon Charles
 * What we did:  
