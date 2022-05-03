@@ -3,7 +3,7 @@ It was fortunate that someone made a library for the very difficult task of pars
 
 There were numerous problems. I couldn't import any libraries, despite my best efforts, and had to compile the whole dependency tree into one file with my code to use a library. JS really is as bad as I've heard; I don't like fighting it on every line when I've already got perfectly good languages. Also, CSS is still pretty tricky for me. Not to mention that I think HTML is super boring, which is why I wasn't willing to give up on my idea and make something boring with it.
 
-The API search terms here may look ugly to you, but getting this to work was actually the easiest part of the project. I like this function.
+The API search terms here may look ugly to you, but getting this to work was actually the easiest part of the project. I like this function. There were some tickmarks in it that had to be removed here for github markdown stuff.
 
 ```// Given an arbitrary string, tries to produce the title of a wikipedia article (like a search bar)
 async function getTitle(entry)
