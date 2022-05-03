@@ -15,7 +15,7 @@ async function getTitle(entry)
 }
 ```
 
-#Kathryn's Thoughts:
+# Kathryn's Thoughts:
 
 Something I did well:  I believe that I was able to communicate my issues well.  I had some learning curves because 
 of some new material, but I feel much more comfortable because I was able to reach out and ask questions.
