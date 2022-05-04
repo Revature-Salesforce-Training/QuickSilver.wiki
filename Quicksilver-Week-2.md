@@ -45,9 +45,9 @@
 ## 05/04/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Gave our P0 presentation, did individual Retrospective, Introduction to Salesforce Admin.
+* Going to do: Group Retrospective, Trailmixes, continuing to study new material.
+* Blockers: None
 
 ### Alex Griggs - Team Lead Week 2
 * What we did: 
