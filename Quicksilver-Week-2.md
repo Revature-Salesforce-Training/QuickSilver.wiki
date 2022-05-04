@@ -55,9 +55,9 @@
 * Blockers: None
 
 ### Nate Kappler
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Presented project, learnt more about salesforce
+* Going to do: Get more Trailheads done, study more material
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
