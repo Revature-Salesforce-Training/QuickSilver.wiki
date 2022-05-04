@@ -50,9 +50,9 @@
 * Blockers: None
 
 ### Alex Griggs - Team Lead Week 2
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Presentations, individual retrospective
+* Going to do: Trailhead
+* Blockers: None
 
 ### Nate Kappler
 * What we did: 
