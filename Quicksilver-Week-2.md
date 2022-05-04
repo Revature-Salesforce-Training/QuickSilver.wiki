@@ -60,6 +60,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished presentation and started studying week 2 notes
+* Going to do: Do some more trailheads and read the notes
+* Blockers: none
