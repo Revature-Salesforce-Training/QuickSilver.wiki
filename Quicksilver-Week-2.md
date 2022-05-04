@@ -41,3 +41,25 @@
 * What we did: Finished project Zero
 * Going to do: Study notes & do more modules
 * Blockers: Quizzes
+
+## 05/04/2022
+
+### Kathryn Olsen
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs - Team Lead Week 2
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Nate Kappler
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles
+* What we did: 
+* Going to do: 
+* Blockers: 
