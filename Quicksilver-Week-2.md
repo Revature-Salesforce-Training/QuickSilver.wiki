@@ -67,9 +67,9 @@
 ## 05/05/2022
 
 ### Kathryn Olsen
-* What we did:
-* Going to do:
-* Blockers:
+* What we did: Trailmixes. Challenges.
+* Going to do: Studying the modules, doing Trailmixes, learning Salesforce Admin.
+* Blockers: None.
 
 ### Alex Griggs - Team Lead Week 2
 * What we did:
