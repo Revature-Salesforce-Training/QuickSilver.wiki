@@ -77,9 +77,9 @@
 * Blockers: None
 
 ### Nate Kappler
-* What we did:
-* Going to do:
-* Blockers:
+* What we did: Finished some trailheads and learnt more about Salesforce
+* Going to do: Finish data security trailhead
+* Blockers: Data modeling Salesforce not updating to show street address field so it cannot be completed
 
 ### Zablon Charles
 * What we did:
