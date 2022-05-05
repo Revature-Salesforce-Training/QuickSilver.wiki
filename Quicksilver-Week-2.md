@@ -82,6 +82,6 @@
 * Blockers: Data modeling Salesforce not updating to show street address field so it cannot be completed
 
 ### Zablon Charles
-* What we did:
-* Going to do:
-* Blockers:
+* What we did: Did more trailheads
+* Going to do: Trailheads, Study notes
+* Blockers: None
