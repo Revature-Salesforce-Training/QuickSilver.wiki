@@ -63,3 +63,25 @@
 * What we did: Finished presentation and started studying week 2 notes
 * Going to do: Do some more trailheads and read the notes
 * Blockers: none
+
+## 05/05/2022
+
+### Kathryn Olsen
+* What we did:
+* Going to do:
+* Blockers:
+
+### Alex Griggs - Team Lead Week 2
+* What we did:
+* Going to do:
+* Blockers:
+
+### Nate Kappler
+* What we did:
+* Going to do:
+* Blockers:
+
+### Zablon Charles
+* What we did:
+* Going to do:
+* Blockers:
