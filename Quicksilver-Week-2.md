@@ -99,9 +99,9 @@
 * Blockers: None
 
 ### Nate Kappler
-* What we did:
-* Going to do:
-* Blockers:
+* What we did: Made ERD for P1 and did trailheads
+* Going to do: Do more trailheads
+* Blockers: None
 
 ### Zablon Charles
 * What we did:
