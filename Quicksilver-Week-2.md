@@ -89,9 +89,9 @@
 ## 05/06/2022
 
 ### Kathryn Olsen
-* What we did:
-* Going to do:
-* Blockers:
+* What we did: Studied SalesForce, Worked on Trailheads and ERDs for P1.
+* Going to do: Finish ERD for P1 and continue to study Salesforce topics.
+* Blockers: None
 
 ### Alex Griggs - Team Lead Week 2
 * What we did:
