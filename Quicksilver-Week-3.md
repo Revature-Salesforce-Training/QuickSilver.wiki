@@ -11,9 +11,9 @@
 * Blockers:
 
 ### Nate Kappler - Team Lead Week 3
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Studied the week 2 modules for the quiz's and QC
+* Going to do: Continue working on P1
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
