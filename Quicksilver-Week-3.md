@@ -6,9 +6,9 @@
 * Blockers:  Wanting to do well on first QC.
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: Trailhead
+* Going to do: Study for QC, work on security superbadge
+* Blockers: None
 
 ### Nate Kappler - Team Lead Week 3
 * What we did: Studied the week 2 modules for the quiz's and QC
