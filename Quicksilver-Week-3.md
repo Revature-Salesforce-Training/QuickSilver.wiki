@@ -1,9 +1,9 @@
 ## 05/09/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers:  
+* What we did: Studying, Flash cards, ERD, Preparing for QC & P1.
+* Going to do: Continue studying, Preparing for QC and P1.
+* Blockers:  Wanting to do well on first QC.
 
 ### Alex Griggs
 * What we did: 
