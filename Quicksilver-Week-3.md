@@ -16,6 +16,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Studied for QC and notes from week 2
+* Going to do: Continue P1, prepare for QC
+* Blockers: none
