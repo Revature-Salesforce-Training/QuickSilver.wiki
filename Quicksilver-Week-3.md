@@ -3,7 +3,7 @@
 ### Kathryn Olsen
 * What we did: Studying, Flash cards, ERD, Preparing for QC & P1.
 * Going to do: Continue studying, Preparing for QC and P1.
-* Blockers:  Wanting to do well on first QC.
+* Blockers:  None
 
 ### Alex Griggs
 * What we did: Trailhead
