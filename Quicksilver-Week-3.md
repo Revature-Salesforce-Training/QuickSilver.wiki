@@ -28,9 +28,9 @@
 * Blockers: Practice my speaking skills.
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Trailhead
+* Going to do: Finish security superbadge, prepare for QC
+* Blockers: (potentially) the playgrounds being unresponsive, might be ok by now
 
 ### Nate Kappler - Team Lead Week 3
 * What we did: 
