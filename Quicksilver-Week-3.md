@@ -19,3 +19,25 @@
 * What we did: Studied for QC and notes from week 2
 * Going to do: Continue P1, prepare for QC
 * Blockers: none
+
+## 05/10/2022
+
+### Kathryn Olsen
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Nate Kappler - Team Lead Week 3
+* What we did: 
+* Going to do:
+* Blockers:
+
+### Zablon Charles
+* What we did: 
+* Going to do: 
+* Blockers: 
