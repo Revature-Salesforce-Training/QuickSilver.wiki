@@ -38,6 +38,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Worked on security Trailhead
+* Going to do: Continue trailheads and prepare for QC
+* Blockers: None
