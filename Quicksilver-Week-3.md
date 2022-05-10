@@ -33,9 +33,9 @@
 * Blockers: (potentially) the playgrounds being unresponsive, might be ok by now
 
 ### Nate Kappler - Team Lead Week 3
-* What we did: 
-* Going to do:
-* Blockers:
+* What we did: Took Quiz's, did self assesment, did more trailheads
+* Going to do: Get ready for QC
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
