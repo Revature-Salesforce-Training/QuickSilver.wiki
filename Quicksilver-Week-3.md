@@ -23,9 +23,9 @@
 ## 05/10/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Quizes, Worked on Trailheads, P1.
+* Going to do: Work on Trailheads and P1. Study for QC.
+* Blockers: Practice my speaking skills.
 
 ### Alex Griggs
 * What we did: 
