@@ -25,7 +25,7 @@
 ### Kathryn Olsen
 * What we did: Quizes, Worked on Trailheads, P1.
 * Going to do: Work on Trailheads and P1. Study for QC.
-* Blockers: Practice my speaking skills.
+* Blockers: None
 
 ### Alex Griggs
 * What we did: Trailhead
