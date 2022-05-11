@@ -55,9 +55,9 @@
 * Blockers: Hopefully none
 
 ### Nate Kappler - Team Lead Week 3
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Did QC studying and trailheads
+* Going to do: Finish security badge and work on P1
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
