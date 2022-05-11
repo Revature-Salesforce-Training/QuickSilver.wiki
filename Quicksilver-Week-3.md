@@ -45,9 +45,9 @@
 ## 05/11/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Trailmixes & Study for QC.
+* Going to do: Trailmixes & Study for QC, P1.
+* Blockers: None
 
 ### Alex Griggs
 * What we did: 
