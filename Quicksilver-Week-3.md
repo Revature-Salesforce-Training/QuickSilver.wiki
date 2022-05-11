@@ -50,9 +50,9 @@
 * Blockers: None
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished the security superbadge prereq badges
+* Going to do: Security superbadge
+* Blockers: Hopefully none
 
 ### Nate Kappler - Team Lead Week 3
 * What we did: 
