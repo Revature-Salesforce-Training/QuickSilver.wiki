@@ -60,6 +60,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Trailheads , Studied for QC
+* Going to do: Finish the security badge , continue working on project
+* Blockers: none
