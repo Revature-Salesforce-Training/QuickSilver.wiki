@@ -77,9 +77,9 @@
 * Blockers: Hopefully none, but there might be some, which is why I prioritized P1 over focusonforce
 
 ### Nate Kappler - Team Lead Week 3
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: QC, P1 work and trailheads
+* Going to do: Do more P1 work
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
