@@ -63,3 +63,25 @@
 * What we did: Trailheads , Studied for QC
 * Going to do: Finish the security badge , continue working on project
 * Blockers: none
+
+## 05/12/2022
+
+### Kathryn Olsen
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Nate Kappler - Team Lead Week 3
+* What we did: 
+* Going to do: 
+* Blockers:
+
+### Zablon Charles
+* What we did: 
+* Going to do: 
+* Blockers: 
