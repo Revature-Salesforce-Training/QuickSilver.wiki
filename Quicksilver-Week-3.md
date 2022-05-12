@@ -82,6 +82,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: QC , Trailheads
+* Going to do: P1 Project
+* Blockers: None
