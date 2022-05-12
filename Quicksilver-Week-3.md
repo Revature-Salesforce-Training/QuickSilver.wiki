@@ -67,9 +67,9 @@
 ## 05/12/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: QC, Security Trailmix
+* Going to do: P1
+* Blockers: None
 
 ### Alex Griggs
 * What we did: Finished the security superbadge
