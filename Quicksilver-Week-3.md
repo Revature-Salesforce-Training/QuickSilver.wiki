@@ -72,9 +72,9 @@
 * Blockers: 
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished the security superbadge
+* Going to do: P1
+* Blockers: Hopefully none, but there might be some, which is why I prioritized P1 over focusonforce
 
 ### Nate Kappler - Team Lead Week 3
 * What we did: 
