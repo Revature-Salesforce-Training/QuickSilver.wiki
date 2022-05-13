@@ -99,9 +99,9 @@
 * Blockers: None but it took a really long time to make the playground yesterday
 
 ### Nate Kappler - Team Lead Week 3
-* What we did:
-* Going to do: 
-* Blockers: 
+* What we did: P1 work, trailmix's
+* Going to do: Do more P1 work and study more on focusonforce
+* Blockers: None
 
 ### Zablon Charles
 * What we did: 
