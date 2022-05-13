@@ -104,6 +104,6 @@
 * Blockers: None
 
 ### Zablon Charles
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Trailhead, P1 
+* Going to do: P1, FocusonOne practice test
+* Blockers: None
