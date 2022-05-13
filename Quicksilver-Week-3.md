@@ -94,9 +94,9 @@
 * Blockers: None
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Worked on P1
+* Going to do: P1
+* Blockers: None but it took a really long time to make the playground yesterday
 
 ### Nate Kappler - Team Lead Week 3
 * What we did:
