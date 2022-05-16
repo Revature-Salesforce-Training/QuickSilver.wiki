@@ -21,6 +21,6 @@
 * Blockers: None
 
 ### Reis Taylor
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: I now have 69 trailhead badges. 
+* Going to do: Get acquainted with Quicksilver, its dynamics, and the way things work within my new cohort.
+* Blockers: Adapting to the less intuitive aspects of my new surroundings.
