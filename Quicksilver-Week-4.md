@@ -6,9 +6,9 @@
 * Blockers:  Playground  permission issues.
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Worked P1
+* Going to do: P1
+* Blockers: Hopefully none
 
 ### Nate Kappler 
 * What we did: 
