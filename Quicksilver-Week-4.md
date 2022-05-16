@@ -10,12 +10,12 @@
 * Going to do: 
 * Blockers: 
 
-### Nate Kappler - Team Lead Week 3
+### Nate Kappler 
 * What we did: 
 * Going to do: 
 * Blockers: 
 
-### Zablon Charles
+### Zablon Charles - Team Lead Week 4
 * What we did: 
 * Going to do: 
 * Blockers: 
