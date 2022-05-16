@@ -1,9 +1,9 @@
 ## 05/16/2022
 
 ### Kathryn Olsen
-* What we did:
-* Going to do: 
-* Blockers:  
+* What we did: Security badge, P1
+* Going to do: P1
+* Blockers:  Playground  permission issues.
 
 ### Alex Griggs
 * What we did: 
