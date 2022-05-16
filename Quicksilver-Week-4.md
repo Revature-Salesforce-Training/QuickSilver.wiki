@@ -16,9 +16,9 @@
 * Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Studied for Week 3 material, focused on P1
+* Going to do: Prepare for QC
+* Blockers: None
 
 ### Reis Taylor
 * What we did: 
