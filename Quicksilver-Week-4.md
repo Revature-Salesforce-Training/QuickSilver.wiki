@@ -11,9 +11,9 @@
 * Blockers: Hopefully none
 
 ### Nate Kappler 
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: P1 work and studying for Quiz's
+* Going to do: More P1 work
+* Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
 * What we did: 
