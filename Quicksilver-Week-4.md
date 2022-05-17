@@ -33,9 +33,9 @@
 * Blockers: None
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers:
+* What we did: P1
+* Going to do: P1
+* Blockers: Unfamiliar with the ins and outs of a lot of these tools
 
 ### Nate Kappler 
 * What we did: 
