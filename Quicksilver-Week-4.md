@@ -28,9 +28,9 @@
 ## 05/17/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Tests, Self Assessment, As much work on P1 as possible.
+* Going to do: QC, P1 completing.
+* Blockers: None
 
 ### Alex Griggs
 * What we did: 
