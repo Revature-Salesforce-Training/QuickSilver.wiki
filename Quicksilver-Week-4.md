@@ -24,3 +24,30 @@
 * What we did: I now have 69 trailhead badges. 
 * Going to do: Get acquainted with Quicksilver, its dynamics, and the way things work within my new cohort.
 * Blockers: Adapting to the less intuitive aspects of my new surroundings.
+
+## 05/17/2022
+
+### Kathryn Olsen
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers:
+
+### Nate Kappler 
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles - Team Lead Week 4
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Reis Taylor
+* What we did:  
+* Going to do: 
+* Blockers: 
