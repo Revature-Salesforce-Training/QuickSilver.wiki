@@ -48,6 +48,6 @@
 * Blockers: None
 
 ### Reis Taylor
-* What we did:  
-* Going to do: 
-* Blockers: 
+* What we did: Kathryn and I worked on her P1 project, then I completed my 70th trailhead badge.
+* Going to do: Continue working with Kathryn when possible. Work with Quicksilver to raise our level of teamwork.
+* Blockers: My roadblocks are your roadblocks. 
