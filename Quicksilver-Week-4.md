@@ -38,9 +38,9 @@
 * Blockers: Unfamiliar with the ins and outs of a lot of these tools
 
 ### Nate Kappler 
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: P1 work and tests
+* Going to do: P1 work
+* Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
 * What we did: 
