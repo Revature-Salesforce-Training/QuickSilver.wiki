@@ -43,9 +43,9 @@
 * Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: P1, studied for QC
+* Going to do: Finish P1
+* Blockers: None
 
 ### Reis Taylor
 * What we did:  
