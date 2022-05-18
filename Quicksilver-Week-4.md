@@ -55,9 +55,9 @@
 ## 05/18/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: QC, Worked on P1
+* Going to do: Present P1, Focus on Force
+* Blockers: Studying as much as possible.
 
 ### Alex Griggs
 * What we did: 
