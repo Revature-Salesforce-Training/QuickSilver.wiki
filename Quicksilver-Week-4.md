@@ -70,9 +70,9 @@
 * Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Worked on p1
+* Going to do: Focusonone, sign up for cert exam
+* Blockers: none
 
 ### Reis Taylor
 * What we did: 
