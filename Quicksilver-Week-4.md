@@ -65,9 +65,9 @@
 * Blockers: I think the practice exams are going to help a lot, hopefully enough that I pass on the first try
 
 ### Nate Kappler 
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Stayed up all night to finish as many features on P1 as i could
+* Going to do: Present P1 and study for cert exam
+* Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
 * What we did: 
