@@ -60,9 +60,9 @@
 * Blockers: Studying as much as possible.
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished P1
+* Going to do: Present, use any flex time on cert practice exams
+* Blockers: I think the practice exams are going to help a lot, hopefully enough that I pass on the first try
 
 ### Nate Kappler 
 * What we did: 
