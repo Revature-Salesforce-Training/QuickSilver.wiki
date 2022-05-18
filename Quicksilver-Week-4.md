@@ -75,6 +75,6 @@
 * Blockers: none
 
 ### Reis Taylor
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Worked with Kathryn, Alex, Yuri, Samir, Matthew, and Louis to complete core requirements for today's project.
+* Going to do: Brush up on Flows ahead of our group's P1 redo later this week.
+* Blockers: Not having enough time to help everyone individually to the degree they would always like.
