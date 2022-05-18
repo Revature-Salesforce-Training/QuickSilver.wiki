@@ -51,3 +51,30 @@
 * What we did: Kathryn and I worked on her P1 project, then I completed my 70th trailhead badge.
 * Going to do: Continue working with Kathryn when possible. Work with Quicksilver to raise our level of teamwork.
 * Blockers: My roadblocks are your roadblocks. 
+
+## 05/18/2022
+
+### Kathryn Olsen
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Nate Kappler 
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles - Team Lead Week 4
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Reis Taylor
+* What we did: 
+* Going to do: 
+* Blockers: 
