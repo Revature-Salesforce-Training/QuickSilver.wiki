@@ -97,9 +97,9 @@
 * Blockers: Need more time for cert Prep
 
 ### Zablon Charles - Team Lead Week 4
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Finished P1, Cert Exam
+* Going to do: Prepare for cert exam, P2
+* Blockers: Time management
 
 ### Reis Taylor
 Completed: I now have 71 trailhead badges.<br>
