@@ -92,9 +92,9 @@
 * Blockers: Not enough time to do both optimally
 
 ### Nate Kappler 
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: P1, Sudied for cert
+* Going to do: Prepare for cert, do p1 again
+* Blockers: Need more time for cert Prep
 
 ### Zablon Charles - Team Lead Week 4
 * What we did: 
