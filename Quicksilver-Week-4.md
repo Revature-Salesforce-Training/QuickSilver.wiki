@@ -82,9 +82,9 @@
 ## 05/19/2022
 
 ### Kathryn Olsen
-* What we did:
-* Going to do:
-* Blockers: 
+* What we did: P1, Worked on Focus On Force
+* Going to do: P1 with group, Focus on Force practice.
+* Blockers: Trying to get better at the exam so I pass.
 
 ### Alex Griggs
 * What we did:
