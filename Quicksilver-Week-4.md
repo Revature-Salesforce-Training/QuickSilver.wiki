@@ -87,9 +87,9 @@
 * Blockers: Trying to get better at the exam so I pass.
 
 ### Alex Griggs
-* What we did:
-* Going to do:
-* Blockers: 
+* What we did: Presented, studied for the cert exam
+* Going to do: Prepare for cert exam and help with hackathon
+* Blockers: Not enough time to do both optimally
 
 ### Nate Kappler 
 * What we did: 
