@@ -88,7 +88,7 @@
 
 ### Alex Griggs
 * What we did: Presented, studied for the cert exam
-* Going to do: Prepare for cert exam and help with hackathon
+* Going to do: Prepare for cert exam
 * Blockers: Not enough time to do both optimally
 
 ### Nate Kappler 
