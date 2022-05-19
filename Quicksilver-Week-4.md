@@ -78,3 +78,30 @@
 * What we did: Worked with Kathryn, Alex, Yuri, Samir, Matthew, and Louis to complete core requirements for today's project.
 * Going to do: Brush up on Flows ahead of our group's P1 redo later this week.
 * Blockers: Not having enough time to help everyone individually to the degree they would always like.
+
+## 05/19/2022
+
+### Kathryn Olsen
+* What we did:
+* Going to do:
+* Blockers: 
+
+### Alex Griggs
+* What we did:
+* Going to do:
+* Blockers: 
+
+### Nate Kappler 
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles - Team Lead Week 4
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Reis Taylor
+* What we did: 
+* Going to do: 
+* Blockers: 
