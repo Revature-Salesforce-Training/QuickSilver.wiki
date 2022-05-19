@@ -102,6 +102,6 @@
 * Blockers: 
 
 ### Reis Taylor
-Completed: I now have 71 trailhead badges.
-To Do: Complete notecards for the "Interface" portion of the PD1 exam prep, ad pass along an encouraging anecdote.
+Completed: I now have 71 trailhead badges.<br>
+To Do: Complete notecards for the "Interface" portion of the PD1 exam prep, and pass along an encouraging anecdote.<br>
 Roadblocks: I keep forgetting to be so cheerful.
