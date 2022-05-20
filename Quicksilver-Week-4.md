@@ -114,9 +114,9 @@ Roadblocks: I keep forgetting to be so cheerful.
 * Blockers: Studying
 
 ### Alex Griggs
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: I prepared for the cert exam
+* Going to do: Take the cert exam
+* Blockers: None
 
 ### Nate Kappler 
 * What we did: 
