@@ -124,9 +124,9 @@ Roadblocks: I keep forgetting to be so cheerful.
 * Blockers: None
 
 ### Zablon Charles - Team Lead Week 4
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Did the cert exam
+* Going to do: Help my team get ready for the exam
+* Blockers: None
 
 ### Reis Taylor
 Completed: 
