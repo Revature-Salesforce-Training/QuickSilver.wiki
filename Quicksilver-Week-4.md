@@ -109,9 +109,9 @@ Roadblocks: I keep forgetting to be so cheerful.
 ## 05/20/2022
 
 ### Kathryn Olsen
-* What we did: 
-* Going to do: 
-* Blockers: 
+* What we did: Studied for Cert Exam
+* Going to do: Studied for Cert Exam
+* Blockers: Studying
 
 ### Alex Griggs
 * What we did: 
