@@ -105,3 +105,30 @@
 Completed: I now have 71 trailhead badges.<br>
 To Do: Complete notecards for the "Interface" portion of the PD1 exam prep, and pass along an encouraging anecdote.<br>
 Roadblocks: I keep forgetting to be so cheerful.
+
+## 05/20/2022
+
+### Kathryn Olsen
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Alex Griggs
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Nate Kappler 
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Zablon Charles - Team Lead Week 4
+* What we did: 
+* Going to do: 
+* Blockers: 
+
+### Reis Taylor
+Completed: 
+To Do: 
+Roadblocks: 
