@@ -129,6 +129,6 @@ Roadblocks: I keep forgetting to be so cheerful.
 * Blockers: None
 
 ### Reis Taylor
-Completed: 
-To Do: 
-Roadblocks: 
+Completed: presentation features.
+To Do: help others prepare for P2
+Roadblocks: Finding what help to provide.
