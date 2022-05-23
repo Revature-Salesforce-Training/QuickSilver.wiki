@@ -1,9 +1,9 @@
 ## 05/27/2022
 
 ### Kathryn Olsen
-* Completed: 
-* To Do: 
-* Roadblocks:  
+* Completed: Admin Cert Exam
+* To Do: Study Admin Cert, Start Studying Apex
+* Roadblocks:  Wanting to pass Cert Exam
 
 ### Alex Griggs
 * Completed: 
