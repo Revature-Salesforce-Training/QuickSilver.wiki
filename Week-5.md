@@ -129,6 +129,6 @@ Roadblocks: Wanting to pass Cert Exam
 * Roadblocks: None
 
 ### Reis Taylor
-Completed: Sat outside in the shade and studied notecards all weekend to prepare for PD1 and Platform App Builder
+Completed: Sat outside in the shade and studied notecards all weekend to prepare for PD1 and Platform App Builder <br>
 To Do: Learn Javascript ahead of Weeks 7 and 8 <br>
 Roadblocks: So many things to learn it's hard for me to focus on one.
