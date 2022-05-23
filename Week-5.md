@@ -114,9 +114,9 @@
 * Roadblocks:  
 
 ### Alex Griggs
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Failed the cert exam
+* To Do: Prepare for the next attempt, probably learn some new material
+* Roadblocks: Finding the time for both
 
 ### Nate Kappler 
 * Completed: 
