@@ -119,9 +119,9 @@
 * Roadblocks: Finding the time for both
 
 ### Nate Kappler 
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Do cert exam
+* To Do: Focus on new material
+* Roadblocks: None
 
 ### Zablon Charles
 * Completed: 
