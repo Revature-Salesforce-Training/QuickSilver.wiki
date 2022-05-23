@@ -124,9 +124,9 @@
 * Roadblocks: None
 
 ### Zablon Charles
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Studied for cert exam
+* To Do: Get ready for apex and new material
+* Roadblocks: None
 
 ### Reis Taylor
 * Completed: 
