@@ -97,9 +97,9 @@
 * Roadblocks: None
 
 ### Zablon Charles
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Apex modules
+* To Do: Study for week 5 material
+* Roadblocks: Cert exam
 
 ### Reis Taylor
 * Completed: Reviewed Apex foundations <br>
