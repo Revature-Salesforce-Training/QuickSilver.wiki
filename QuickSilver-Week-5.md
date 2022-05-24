@@ -102,9 +102,9 @@
 * Roadblocks: 
 
 ### Reis Taylor
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Reviewed Apex foundations <br>
+* To Do: Make SOQL notecards <br>
+* Roadblocks: Planning a massive birthday party for my daughter on June 25th. <br>
 
 ## 05/23/2022
 
