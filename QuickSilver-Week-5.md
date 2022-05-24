@@ -84,7 +84,7 @@
 ### Kathryn Olsen
 * Completed: Introduction To Apex, Apex Trailmixes
 * To Do: Apex, Study
-* Roadblocks:  
+* Roadblocks:  Cert Exam Study
 
 ### Alex Griggs
 * Completed: 
