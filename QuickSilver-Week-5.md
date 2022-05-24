@@ -87,9 +87,9 @@
 * Roadblocks:  Cert Exam Study
 
 ### Alex Griggs
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Learned the basics of Apex
+* To Do: Study for the cert exam, take a look at P2
+* Roadblocks: None
 
 ### Nate Kappler 
 * Completed: 
