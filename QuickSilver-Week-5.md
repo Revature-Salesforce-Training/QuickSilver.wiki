@@ -82,8 +82,8 @@
 ## 05/24/2022
 
 ### Kathryn Olsen
-* Completed: 
-* To Do: 
+* Completed: Introduction To Apex, Apex Trailmixes
+* To Do: Apex, Study
 * Roadblocks:  
 
 ### Alex Griggs
