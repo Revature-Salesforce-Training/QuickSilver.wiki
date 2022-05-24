@@ -92,9 +92,9 @@
 * Roadblocks: None
 
 ### Nate Kappler 
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Learnt basics of apex
+* To Do: Learn more apex
+* Roadblocks: None
 
 ### Zablon Charles
 * Completed: 
