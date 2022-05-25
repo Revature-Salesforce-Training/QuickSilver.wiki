@@ -65,9 +65,9 @@
 * Roadblocks: Hopefully none today, but a few things came up yesterday that set me back a little
 
 ### Nate Kappler 
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: SOSL, SOQL, TCL, DML
+* To Do: Look over current material
+* Roadblocks: Gotta make sure I know the new material
 
 ### Zablon Charles
 * Completed: 
