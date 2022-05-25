@@ -74,7 +74,7 @@
 * To Do: 
 * Roadblocks: 
 <ul>
-### <h3>Reis Taylor</h3>
+<h3>Reis Taylor</h3>
 <li> Completed: About 90% of my portfolio. I found an excellent online learning platform and registered for a monthly subscription. </li>
 <li>To Do: Finish making notecards to cover the material from this week that overlaps with PD1, and complete all video series related to Apex/SOQL basics and bulkifying/testing triggers. </li>
 <li>Roadblocks: I have a doctor's appointment following class today. My daughter's first recital is also this evening</li>
