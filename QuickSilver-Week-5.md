@@ -70,9 +70,10 @@
 * Roadblocks: Gotta make sure I know the new material
 
 ### Zablon Charles
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Studied week 5 material, modules
+* To Do: Week 5 notes, modules
+* Roadblocks: None
+
 <ul>
 <h3>Reis Taylor</h3>
 <li> Completed: About 90% of my portfolio. I found an excellent online learning platform and registered for a monthly subscription. </li>
