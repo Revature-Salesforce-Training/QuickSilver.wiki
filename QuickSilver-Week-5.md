@@ -55,9 +55,9 @@
 ## 05/25/2022
 
 ### Kathryn Olsen
-* Completed: 
-* To Do: 
-* Roadblocks:  
+* Completed: SOQL, SOSL, DML, TCL
+* To Do:  SOQL, SOSL, DML, TCL
+* Roadblocks: New Material
 
 ### Alex Griggs
 * Completed: 
