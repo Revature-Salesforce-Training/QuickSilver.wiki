@@ -60,9 +60,9 @@
 * Roadblocks: New Material
 
 ### Alex Griggs
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Saw a lot of new material
+* To Do: Review yesterday's material
+* Roadblocks: Hopefully none today, but a few things came up yesterday that set me back a little
 
 ### Nate Kappler 
 * Completed: 
