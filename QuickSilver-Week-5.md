@@ -43,9 +43,9 @@
 * Roadblocks: 
 
 ### Zablon Charles
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Studied week 5 material, modules
+* To Do: Week 5 notes, modules
+* Roadblocks: Material
 
 ### Reis Taylor
 * Completed: 
