@@ -38,14 +38,14 @@
 * Roadblocks: 
 
 ### Nate Kappler 
+* Completed: Went over OOP
+* To Do: Continue learning content
+* Roadblocks: None
+
+### Zablon Charles
 * Completed: 
 * To Do: 
 * Roadblocks: 
-
-### Zablon Charles
-* Completed: Studied week 5 material, modules
-* To Do: Week 5 notes, modules
-* Roadblocks: Material
 
 ### Reis Taylor
 * Completed: 
