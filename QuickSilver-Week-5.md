@@ -28,9 +28,9 @@
 ## 05/26/2022
 
 ### Kathryn Olsen
-* Completed: 
-* To Do: 
-* Roadblocks:  
+* Completed: Learned about Object Oriented Programming in detail
+* To Do: Continue to learn new topics
+* Roadblocks:  Study Study Study, Cert Exam
 
 ### Alex Griggs
 * Completed: 
