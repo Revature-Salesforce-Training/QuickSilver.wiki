@@ -43,9 +43,9 @@
 * Roadblocks: None
 
 ### Zablon Charles
-* Completed: 
-* To Do: 
-* Roadblocks: 
+* Completed: Part 1 of Week 5 material
+* To Do: Continue with week 5 material
+* Roadblocks: Material
 
 ### Reis Taylor
 <ul>
