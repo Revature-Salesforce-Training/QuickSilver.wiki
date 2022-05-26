@@ -48,9 +48,12 @@
 * Roadblocks: 
 
 ### Reis Taylor
-* Completed: 
-* To Do: 
-* Roadblocks: 
+<ul>
+<h3>Reis Taylor</h3>
+<li> Completed Apex Academy 1 </li>
+<li> Study material related to Apex/SOQL basics and bulkifying/testing triggers. </li>
+<li>Roadblocks: I have a doctor's appointment following class today. My daughter's first recital is also this evening</li>
+</ul>
 
 ## 05/25/2022
 
